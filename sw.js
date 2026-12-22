@@ -1,6 +1,6 @@
 // Généré au build par src/pwa/service-worker.ts : ne pas modifier à la main.
-const VERSION = 'souffle-elkdz6'
-const FICHIERS = ["./","index.html","assets/index-BQzm0S7M.js","assets/bricolage-grotesque-latin-ext-wght-normal-BzvOKk0a.woff2","assets/bricolage-grotesque-latin-wght-normal-CSj8YlpE.woff2","assets/bricolage-grotesque-vietnamese-wght-normal-CP_kUC2S.woff2","assets/hanken-grotesk-latin-ext-wght-normal-Dg-wlmqe.woff2","assets/hanken-grotesk-latin-wght-normal-CaVRRdDk.woff2","assets/hanken-grotesk-vietnamese-wght-normal-CHiFlh_0.woff2","assets/index-Bje1mohj.css","manifest.webmanifest","icons/icone.svg","icons/icone-192.png","icons/icone-512.png","icons/apple-touch-icon.png"]
+const VERSION = 'souffle-1jzosja'
+const FICHIERS = ["./","index.html","assets/index-DbmPtmCG.js","assets/index-CXF2QIhs.css","assets/silkscreen-latin-400-normal-CtPo2yA5.woff2","assets/silkscreen-latin-400-normal-D0DfPJut.woff","assets/space-mono-latin-400-normal-Rg4St2Dn.woff2","assets/space-mono-latin-400-normal-_3DlpgIW.woff","assets/space-mono-latin-700-normal-D7A851RN.woff","assets/space-mono-latin-700-normal-mWgeinG7.woff2","manifest.webmanifest","icons/icone.svg","icons/icone-192.png","icons/icone-512.png","icons/apple-touch-icon.png"]
 
 self.addEventListener('install', (e) => {
   e.waitUntil(caches.open(VERSION).then((c) => c.addAll(FICHIERS)).then(() => self.skipWaiting()))
